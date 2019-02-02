@@ -16,10 +16,10 @@
 # Heroku deploy
 
 # After class
-* Create an end to end api (including database)
-** Create a github project
-** Generate an expressjs project
-** Create a route
-** Create a mongodb model
-** Use the model in the route
-** Connect to the heroku hosting
+Create an end to end api (including database)
+* Create a github project
+* Generate an expressjs project
+* Create a route
+* Create a mongodb model
+* Use the model in the route
+* Connect to the heroku hosting
